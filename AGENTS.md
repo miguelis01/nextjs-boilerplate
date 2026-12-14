@@ -1,0 +1,31 @@
+# AGENTS.md
+
+Boilerplate Next.js para novos projetos. Num projeto criado a partir dele, troque esta linha por uma frase sobre o que o projeto é.
+
+## Stack
+
+Next.js (App Router), React e TypeScript. As versões estão no `package.json`.
+
+- Não use o TypeScript 7: o Next 16.2 não encontra nele a API de compilador de que precisa, e o `next build` falha.
+
+## Comandos
+
+```bash
+npm run dev     # servidor de desenvolvimento
+npm run build   # build de produção (também roda a checagem de tipos)
+npm run start   # serve o build
+npm run lint    # ESLint (config em eslint.config.mjs)
+npm run format  # formata o projeto com o Prettier
+```
+
+## Quality gates
+
+- **pre-commit** (Husky + lint-staged): roda `eslint --fix` e `prettier --write` nos arquivos em stage, e pode alterá-los no commit.
+- **CI** (GitHub Actions, em todo pull request): ESLint, `prettier --check` e `next build`.
+- **Revisão do Claude** nos pull requests, quando o repositório tem o secret `ANTHROPIC_API_KEY`.
+
+## Convenções
+
+- **Mínimo de código.** Não adicione configuração, ferramentas ou dependências sem necessidade real.
+- Siga as convenções atuais do App Router: Server Components por padrão e `"use client"` só onde houver interatividade.
+- O conteúdo do site é em português (pt-BR). Código e mensagens de commit são em inglês.
