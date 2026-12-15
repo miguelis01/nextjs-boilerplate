@@ -7,6 +7,8 @@
     "start": "next start",
     "lint": "eslint",
     "format": "prettier --write .",
+    "test": "vitest",
+    "check": "next build && vitest run",
     "prepare": "husky"
   },
   "dependencies": {
@@ -22,7 +24,8 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "prettier": "3.10.3",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}": [

@@ -22,7 +22,7 @@ The template copies files only. Set these up in every repository created from it
 | `eslint.config.mjs`, `.prettierrc`    | ESLint (`eslint-config-next`) and Prettier                                 |
 | `.husky/pre-commit`                   | Runs lint-staged: ESLint and Prettier on staged files                      |
 | `.github/workflows/lint.yml`          | ESLint and `prettier --check` on pull requests                             |
-| `.github/workflows/build.yml`         | `next build` (with type check) on pull requests                            |
+| `.github/workflows/build.yml`         | `next build` (with type check) and Vitest tests on pull requests           |
 | `.github/workflows/claude-review.yml` | Claude reviews pull requests against `AGENTS.md`                           |
 | `.github/dependabot.yml`              | Weekly npm and GitHub Actions updates; holds TypeScript below 7            |
 | `AGENTS.md`, `CLAUDE.md`              | Instructions for coding agents                                             |

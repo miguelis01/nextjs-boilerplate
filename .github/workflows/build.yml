@@ -22,5 +22,5 @@ jobs:
 
       - run: npm ci
 
-      # next build also runs the TypeScript type check.
-      - run: npm run build
+      # Runs next build (which also type checks) and then the tests.
+      - run: npm run check
