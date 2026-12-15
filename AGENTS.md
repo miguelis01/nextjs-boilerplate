@@ -2,6 +2,8 @@
 
 Boilerplate Next.js para novos projetos. Num projeto criado a partir dele, troque esta linha por uma frase sobre o que o projeto é.
 
+Para configurar um repositório novo (GitHub, Vercel, secrets), siga o `SETUP.md`. Ele basta: não é preciso investigar o repositório.
+
 ## Stack
 
 Next.js (App Router), React e TypeScript. As versões estão no `package.json`.
