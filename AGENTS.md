@@ -16,12 +16,14 @@ npm run build   # build de produção (também roda a checagem de tipos)
 npm run start   # serve o build
 npm run lint    # ESLint (config em eslint.config.mjs)
 npm run format  # formata o projeto com o Prettier
+npm run test    # testes com o Vitest, em modo watch (usa o último build)
+npm run check   # faz o build e roda os testes uma vez
 ```
 
 ## Quality gates
 
 - **pre-commit** (Husky + lint-staged): roda `eslint --fix` e `prettier --write` nos arquivos em stage, e pode alterá-los no commit.
-- **CI** (GitHub Actions, em todo pull request): ESLint, `prettier --check` e `next build`.
+- **CI** (GitHub Actions, em todo pull request): ESLint, `prettier --check`, `next build` e os testes do Vitest.
 - **Revisão do Claude** nos pull requests, quando o repositório tem o secret `ANTHROPIC_API_KEY`.
 
 ## Convenções
