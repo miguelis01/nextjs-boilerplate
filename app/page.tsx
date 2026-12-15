@@ -1,5 +1,7 @@
-import { notFound } from "next/navigation";
-
 export default function Page() {
-  notFound();
+  return (
+    <main>
+      <h1>Novo projeto</h1>
+    </main>
+  );
 }
