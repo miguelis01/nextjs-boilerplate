@@ -7,6 +7,7 @@ A boilerplate for future projects: Next.js (App Router), React and TypeScript, w
 1. On GitHub, click **Use this template** → **Create a new repository**.
 2. Clone it and run `npm install`. This also installs the pre-commit hook.
 3. Rename the project in `package.json`, replace the first line of `AGENTS.md` and rewrite this README.
+4. Run `npm run dev` and open <http://localhost:3000>.
 
 ## GitHub setup for each new repository
 
