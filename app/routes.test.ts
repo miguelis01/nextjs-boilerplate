@@ -67,11 +67,11 @@ test("status counts the open database connections", async () => {
     return (await response.json()).database.open_connections;
   };
 
-  await openConnections();
+  const before = await openConnections();
   const client = new Client({ connectionString: process.env.DATABASE_URL });
   await client.connect();
   try {
-    await openConnections();
+    expect(await openConnections()).toBe(before + 1);
   } finally {
     await client.end();
   }
