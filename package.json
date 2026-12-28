@@ -12,20 +12,20 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "next": "16.2.12",
+    "next": "16.5.3",
     "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "@types/pg": "^8.23.1",
-    "@types/react": "^19.3.0",
-    "@vitest/eslint-plugin": "^1.6.28",
+    "@types/react": "^19.3.4",
+    "@vitest/eslint-plugin": "^1.6.29",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.2.12",
+    "eslint-config-next": "16.5.3",
     "husky": "^9.1.7",
-    "lint-staged": "^17.7.0",
+    "lint-staged": "^17.7.1",
     "prettier": "3.10.3",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
